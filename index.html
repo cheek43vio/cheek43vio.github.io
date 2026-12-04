@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小红楼信息论坛入口｜城市生活信息交流与本地资讯聚合平台</title>
+<meta name="description" content="小红楼信息论坛入口是面向本地城市生活的信息交流平台，聚合社区资讯、二手交易、招聘求职、房屋租售与生活服务讨论，帮助用户快速找到小红楼信息论坛入口并参与真实信息互动。">
+<meta name="keywords" content="小红楼信息论坛入口,信息论坛,本地生活信息,社区交流,二手交易,招聘求职">
+<meta name="theme-color" content="#1f4e79">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小红楼信息论坛入口",
+  "url": "https://www.example-xhl-forum.cn/",
+  "description": "小红楼信息论坛入口是面向本地城市生活的信息交流平台，聚合社区资讯、二手交易、招聘求职与生活服务讨论。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-xhl-forum.cn/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f4e79;
+    --brand-2:#2f7fb8;
+    --accent:#e07b39;
+    --ink:#22303c;
+    --ink-soft:#4c5d6b;
+    --line:#d9e3ec;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --ok:#2f8f5b;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(31,78,121,.09);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.6rem)}
+  h2{font-size:clamp(1.3rem,.95rem + 1.4vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,.9rem + .6vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:8px;top:8px;background:#fff;padding:.5rem .8rem;border-radius:8px;z-index:99}
+
+  /* 顶部导航 */
+  header.site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(31,78,121,.97);
+    color:#eaf3fa;
+    box-shadow:0 2px 14px rgba(0,0,0,.14);
+  }
+  .nav-row{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:#fff;letter-spacing:.02em}
+  .logo:hover{color:#ffd9bd;text-decoration:none}
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,#e07b39,#c4552a);
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  }
+  nav.main-nav{margin-left:auto}
+  nav.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+  nav.main-nav a{
+    display:inline-block;color:#dcebf7;padding:.4rem .7rem;border-radius:8px;font-size:.94rem;
+    transition:background .18s ease,color .18s ease;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3);
+    border-radius:9px;padding:.42rem .8rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:rgba(255,255,255,.22)}
+  .search-box{display:flex;gap:.35rem;align-items:center}
+  .search-box input{
+    width:200px;max-width:46vw;padding:.42rem .7rem;border-radius:9px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.14);color:#fff;font-size:.9rem;
+  }
+  .search-box input::placeholder{color:#c8ddee}
+  .search-box input:focus{outline:2px solid #ffd9bd;background:rgba(255,255,255,.22)}
+  .search-box button{
+    border:0;border-radius:9px;padding:.44rem .8rem;background:var(--accent);color:#fff;
+    font-size:.9rem;cursor:pointer;transition:filter .18s ease;
+  }
+  .search-box button:hover{filter:brightness(1.08)}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(20,52,82,.94),rgba(31,78,121,.78) 55%,rgba(47,127,184,.62)),
+      url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero-inner{padding:clamp(2.4rem,6vw,4.6rem) 0;max-width:760px}
+  .hero .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+    padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+  .hero p.lead{color:#e6f1fa;font-size:clamp(1rem,.92rem + .4vw,1.14rem);max-width:52ch}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,123,57,.35)}
+  .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06);text-decoration:none;color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none}
+  .hero-stats{display:flex;gap:clamp(1rem,4vw,2.6rem);flex-wrap:wrap;margin-top:2rem}
+  .hero-stats div strong{display:block;font-size:clamp(1.25rem,1rem + 1vw,1.7rem);color:#ffd9bd}
+  .hero-stats div span{font-size:.85rem;color:#d8e8f4}
+
+  /* 通用 section */
+  section.block{padding:clamp(2.2rem,5vw,3.6rem) 0}
+  .sec-head{max-width:70ch;margin-bottom:1.6rem}
+  .sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+  .sec-head h2{color:var(--brand);margin-top:.3rem}
+  .sec-head p{color:var(--ink-soft);margin-bottom:0}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.2rem}
+  .cards{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,78,121,.16);border-color:#b9d2e6}
+  .card h3{color:var(--brand);margin-bottom:.45rem}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+  .card .tag{
+    display:inline-block;background:#eaf3fa;color:var(--brand-2);border-radius:999px;
+    font-size:.76rem;padding:.16rem .62rem;margin-right:.35rem;margin-bottom:.35rem;
+  }
+  .card .meta{margin-top:auto;display:flex;gap:.6rem;align-items:center;font-size:.84rem;color:#7a8b99;flex-wrap:wrap}
+  .icon-tile{
+    width:44px;height:44px;border-radius:11px;background:linear-gradient(135deg,#e8f2fa,#d3e6f5);
+    color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+  }
+
+  /* 两栏图文 */
+  .split{display:grid;gap:clamp(1.4rem,4vw,2.8rem);grid-template-columns:.9fr 1.1fr;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figcaption{font-size:.82rem;color:#7a8b99;padding:.55rem .8rem;background:#fff;border-top:1px solid var(--line)}
+  .split .text p{color:var(--ink-soft)}
+
+  /* 列表栏 */
+  .list-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .list-card header{padding:1rem 1.25rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap}
+  .list-card header h3{margin:0;color:var(--brand)}
+  .list-card ul{list-style:none;margin:0;padding:.4rem 0}
+  .list-card li{padding:.7rem 1.25rem;border-bottom:1px dashed #e6eef5;display:flex;gap:.7rem;align-items:flex-start;transition:background .16s ease}
+  .list-card li:last-child{border-bottom:0}
+  .list-card li:hover{background:#f6fafd}
+  .list-card li .idx{color:var(--accent);font-weight:800;font-size:.9rem;flex:0 0 auto;min-width:1.4em}
+  .list-card li .body{font-size:.94rem;color:var(--ink-soft)}
+  .list-card li .body b{color:var(--ink)}
+
+  /* 筛选 */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.38rem .95rem;font-size:.88rem;cursor:pointer;transition:all .16s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .filter-empty{display:none;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem 1.2rem;font-size:.94rem}
+  .filter-empty.show{display:block}
+  .card.hide{display:none}
+
+  /* 互动条 */
+  .actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+    padding:.34rem .7rem;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+    transition:all .16s ease;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f9fd}
+  .act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .act.liked{background:#fdeee4;border-color:var(--accent);color:#b2591f}
+  .act.saved{background:#e9f4ee;border-color:var(--ok);color:#246e46}
+
+  /* FAQ */
+  .faq{max-width:860px;margin-inline:auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+  .faq-item button.q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+    font-weight:600;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+  }
+  .faq-item button.q:hover{background:#f6fafd}
+  .faq-item button.q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-item button.q .mark{transition:transform .2s ease;color:var(--accent);font-weight:800}
+  .faq-item.open button.q .mark{transform:rotate(45deg)}
+  .faq-item .a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.95rem}
+  .faq-item .a .a-inner{padding:0 1.2rem 1.05rem}
+
+  /* 评论区 */
+  .comments{max-width:860px;margin-inline:auto}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;margin-bottom:.8rem}
+  .comment .who{font-size:.88rem;color:var(--brand);font-weight:700;margin-bottom:.25rem}
+  .comment p{margin-bottom:.5rem;color:var(--ink-soft);font-size:.95rem}
+  .comment .when{font-size:.78rem;color:#93a3b0}
+
+  /* 投稿 & 反馈 */
+  .band{
+    background:linear-gradient(120deg,#1f4e79,#2f7fb8);color:#fff;border-radius:18px;
+    padding:clamp(1.6rem,4vw,2.8rem);display:grid;gap:1.4rem;grid-template-columns:1.3fr .9fr;align-items:center;
+    box-shadow:0 16px 40px rgba(31,78,121,.24);
+  }
+  .band h2{color:#fff;margin-bottom:.5rem}
+  .band p{color:#dcecf7;margin-bottom:0}
+  .band .band-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+  /* 页脚 */
+  footer.site-foot{background:#173a5b;color:#c9dced;padding:2.4rem 0 1.4rem;margin-top:2rem;font-size:.92rem}
+  footer.site-foot a{color:#a9cbe6}
+  footer.site-foot a:hover{color:#ffd9bd}
+  .foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.6fr 1fr 1fr 1fr}
+  .foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0}
+  .foot-grid li{margin-bottom:.42rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.84rem;color:#9fbcd4}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(16,35,52,.55);display:none;place-items:center;z-index:90;padding:1rem;
+  }
+  .modal.show{display:grid}
+  .modal-box{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+  }
+  .modal-box h3{color:var(--brand);margin-bottom:.6rem}
+  .modal-box p{color:var(--ink-soft);font-size:.95rem}
+  .modal-box .close-row{display:flex;justify-content:flex-end;margin-top:1.1rem}
+  .modal-box label{display:block;font-size:.86rem;color:var(--ink);margin:.7rem 0 .3rem;font-weight:600}
+  .modal-box input,.modal-box textarea,.modal-box select{
+    width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:.92rem;color:var(--ink);background:#fbfdff;
+  }
+  .modal-box input:focus,.modal-box textarea:focus,.modal-box select:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#173a5b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(31,78,121,.4);display:grid;place-items:center;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px);background:var(--accent)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .split{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr}
+    .band .band-actions{justify-content:flex-start}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    nav.main-nav{margin-left:0;width:100%;order:5;display:none}
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .3rem}
+    nav.main-nav a{display:block;padding:.55rem .7rem}
+    .search-box{width:100%;order:4;display:none}
+    .search-box.open{display:flex}
+    .search-box input{flex:1;max-width:none;width:auto}
+    .hero-inner{padding:2.2rem 0}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="小红楼信息论坛入口首页">
+      <span class="logo-mark" aria-hidden="true">红</span>
+      <span>小红楼信息论坛入口</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">入口指南</a></li>
+        <li><a href="#boards">板块导航</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#choose">如何甄别</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">网友讨论</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box" id="searchBox">
+      <input id="topicSearch" type="search" placeholder="搜索板块或话题，如：二手房" aria-label="搜索论坛板块与话题">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">本地信息 · 社区交流 · 真实互动</span>
+      <h1 id="hero-title">小红楼信息论坛入口</h1>
+      <p class="lead">小红楼信息论坛入口是一个聚焦城市本地生活的信息交流平台。在这里，你可以了解社区动态、查看二手交易与房屋租售信息、浏览招聘求职帖子，也能与同城网友就生活服务话题展开讨论。我们把入口说明、板块导航与使用建议集中整理，帮助你更高效地找到所需信息。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#boards">查看板块导航</a>
+        <a class="btn btn-ghost" href="#guide">了解入口说明</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12+</strong><span>生活信息板块</span></div>
+        <div><strong>8 类</strong><span>本地资讯主题</span></div>
+        <div><strong>每日</strong><span>更新讨论内容</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口指南 -->
+  <section class="block" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Entry Guide</div>
+        <h2 id="guide-title">小红楼信息论坛入口使用指南</h2>
+        <p>第一次接触这类信息论坛的用户，往往会先关心“从哪里进、进去看什么、怎么提问更有效”。本节围绕入口相关的常见疑问做一次系统梳理，让浏览体验更顺畅。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=70"
+               alt="整洁的办公桌面与笔记本电脑，用于浏览小红楼信息论坛入口的日常场景" loading="lazy" width="1200" height="800">
+          <figcaption>日常浏览信息论坛的典型场景：桌面端与移动端均可访问。</figcaption>
+        </figure>
+        <div class="text">
+          <h3>入口定位：先明确你要找什么</h3>
+          <p>小红楼信息论坛入口本质上是一个信息聚合与讨论的起点。进入之后，页面上方通常会按主题划分板块，例如房屋租售、二手闲置、招聘求职、生活服务、同城活动等。建议先根据自己的需求锁定板块，再使用站内搜索缩小范围，避免在海量帖子中反复翻页。</p>
+
+          <h3>阅读顺序：从公告到板块再到热帖</h3>
+          <p>进入论坛后，可以先浏览置顶公告与版规说明，了解发帖格式、内容边界和审核规则；随后进入对应板块查看近期更新；最后再通过热门排行发现同城讨论度较高的话题。这样的阅读顺序能减少无效点击，也能让新用户更快理解社区的语言风格。</p>
+
+          <h3>移动端体验：轻量浏览，随时查看</h3>
+          <p>多数用户会在通勤、午休等碎片时间通过手机查看信息。移动端入口一般会折叠导航、精简楼层显示，并把搜索框放到显眼位置。若需要发布较长内容或上传多张图片，建议改用桌面端，编辑与校对会更方便。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 板块导航 + 筛选 -->
+  <section class="block" id="boards" aria-labelledby="boards-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Boards</div>
+        <h2 id="boards-title">信息论坛常见板块导航</h2>
+        <p>不同城市的信息论坛在板块命名上略有差异，但核心分类大体相通。下面的卡片按主题整理了常见板块及其使用要点，可点击标签进行筛选。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按主题筛选板块">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="居住" aria-pressed="false">居住</button>
+        <button class="chip" type="button" data-filter="交易" aria-pressed="false">交易</button>
+        <button class="chip" type="button" data-filter="工作" aria-pressed="false">工作</button>
+        <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活</button>
+        <button class="chip" type="button" data-filter="交流" aria-pressed="false">交流</button>
+      </div>
+
+      <div class="grid cards" id="boardGrid">
+        <article class="card" data-cat="居住">
+          <div class="icon-tile" aria-hidden="true">房</div>
+          <h3>房屋租售板块</h3>
+          <p>包含整租、合租、转租与二手房源信息。查看时重点关注位置、面积、楼层、价格与发布时间，并留意是否为个人直租。</p>
+          <div><span class="tag">居住</span><span class="tag">租房</span><span class="tag">二手房</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="128">♡ <span>128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="交易">
+          <div class="icon-tile" aria-hidden="true">闲</div>
+          <h3>二手闲置板块</h3>
+          <p>数码、家具、母婴、书籍等闲置物品流转集中地。建议先看实拍图与成色描述，再约在公共场所当面验货交易。</p>
+          <div><span class="tag">交易</span><span class="tag">闲置</span><span class="tag">同城</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="96">♡ <span>96</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工作">
+          <div class="icon-tile" aria-hidden="true">职</div>
+          <h3>招聘求职板块</h3>
+          <p>覆盖门店店员、技术岗位、兼职与实习信息。投递前核对公司名称、工作地点与薪资结构，警惕任何形式的费用收取。</p>
+          <div><span class="tag">工作</span><span class="tag">招聘</span><span class="tag">兼职</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="212">♡ <span>212</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活">
+          <div class="icon-tile" aria-hidden="true">服</div>
+          <h3>生活服务板块</h3>
+          <p>家政保洁、维修安装、搬家运输、教育培训等服务信息汇总。选择服务方时多对比评价与报价，保留沟通记录。</p>
+          <div><span class="tag">生活</span><span class="tag">服务</span><span class="tag">口碑</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="74">♡ <span>74</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="交流">
+          <div class="icon-tile" aria-hidden="true">聊</div>
+          <h3>同城交流板块</h3>
+          <p>围绕城市生活展开的日常讨论，包括交通出行、美食探店、亲子活动等。适合寻找同好，也适合提出本地生活疑问。</p>
+          <div><span class="tag">交流</span><span class="tag">同城</span><span class="tag">话题</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="158">♡ <span>158</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活">
+          <div class="icon-tile" aria-hidden="true">活</div>
+          <h3>同城活动板块</h3>
+          <p>线下市集、兴趣小组、公益志愿与运动约伴等信息。参加前确认活动时间、集合地点与组织方说明。</p>
+          <div><span class="tag">生活</span><span class="tag">活动</span><span class="tag">兴趣</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="63">♡ <span>63</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前筛选下暂无匹配板块，可切换其他主题查看。</p>
+    </div>
+  </section>
+
+  <!-- 热门话题 -->
+  <section class="block" id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Trending</div>
+        <h2 id="topics-title">近期讨论度较高的话题</h2>
+        <p>信息论坛的价值在于持续更新的内容。以下话题整理自居住、通勤、消费与就业等方向，供了解社区讨论热点时参考。</p>
+      </div>
+
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+        <div class="list-card">
+          <header><h3>居住与通勤</h3><span class="tag">话题集</span></header>
+          <ul>
+            <li><span class="idx">01</span><div class="body"><b>老城区小户型如何挑</b>：采光、楼层与周边配套的取舍经验分享。</div></li>
+            <li><span class="idx">02</span><div class="body"><b>地铁沿线租房性价比</b>：通勤时间与租金的平衡讨论。</div></li>
+            <li><span class="idx">03</span><div class="body"><b>合租注意事项清单</b>：费用分摊、公共区域与合同细节整理。</div></li>
+          </ul>
+        </div>
+
+        <div class="list-card">
+          <header><h3>消费与交易</h3><span class="tag">话题集</span></header>
+          <ul>
+            <li><span class="idx">01</span><div class="body"><b>二手数码验机要点</b>：外观、电池与配件核对的实用方法。</div></li>
+            <li><span class="idx">02</span><div class="body"><b>搬家季物品处理</b>：闲置转出与打包顺序的经验总结。</div></li>
+            <li><span class="idx">03</span><div class="body"><b>家政服务比价思路</b>：按面积、频次与项目拆分报价。</div></li>
+          </ul>
+        </div>
+
+        <div class="list-card">
+          <header><h3>就业与成长</h3><span class="tag">话题集</span></header>
+          <ul>
+            <li><span class="idx">01</span><div class="body"><b>门店岗位面试准备</b>：简历、排班与到岗时间沟通。</div></li>
+            <li><span class="idx">02</span><div class="body"><b>兼职信息如何辨别</b>：识别押金、培训费等异常要求。</div></li>
+            <li><span class="idx">03</span><div class="body"><b>转行前的技能储备</b>：从本地招聘信息反推能力方向。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 如何甄别 -->
+  <section class="block" id="choose" aria-labelledby="choose-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Trust</div>
+        <h2 id="choose-title">浏览信息论坛时如何甄别有效信息</h2>
+        <p>信息量越大，筛选能力越重要。以下四条建议适用于多数本地信息论坛的日常使用，能帮助减少无效沟通。</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <div class="icon-tile" aria-hidden="true">验</div>
+          <h3>看发布者信息</h3>
+          <p>关注账号注册时间、历史发帖与回复是否稳定。信息完整、长期活跃的发布者，通常更值得进一步联系。</p>
+        </article>
+        <article class="card">
+          <div class="icon-tile" aria-hidden="true">时</div>
+          <h3>核对发布时间</h3>
+          <p>房屋与招聘信息时效性较强，优先查看近期更新内容。较早的帖子可先确认是否仍然有效，再决定是否联系。</p>
+        </article>
+        <article class="card">
+          <div class="icon-tile" aria-hidden="true">图</div>
+          <h3>比对图文细节</h3>
+          <p>图片与描述应相互印证。若配图模糊、描述含糊，或价格明显偏离常见区间，建议保持谨慎并多方核实。</p>
+        </article>
+        <article class="card">
+          <div class="icon-tile" aria-hidden="true">约</div>
+          <h3>选择安全交易方式</h3>
+          <p>线下见面优先选择公共场所，保留聊天与交易凭证。对任何要求提前转账、缴纳费用的做法都要提高警惕。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿横幅 -->
+  <section class="block" aria-labelledby="submit-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="submit-title">有同城信息想分享？</h2>
+          <p>无论是闲置转让、招聘需求，还是社区见闻与生活经验，都可以整理后投稿。投稿前请确保内容真实、描述清楚，并避免包含他人的隐私信息。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" type="button" id="submitBtn">前往投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">关于小红楼信息论坛入口的常见问题</h2>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">小红楼信息论坛入口主要是做什么的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="a"><div class="a-inner">它是一个面向本地城市生活的信息交流入口，聚合房屋租售、二手交易、招聘求职、生活服务与同城话题等内容，方便用户按主题查找信息、参与讨论。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">第一次使用应该先看哪些板块？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="a"><div class="a-inner">建议先阅读公告与版规，再根据需求进入对应板块。如果只是想了解城市生活氛围，可以从同城交流与热门话题入手。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">在论坛里发布信息需要注意什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="a"><div class="a-inner">发布内容应真实、准确，标题写明关键词，正文补充时间、地点与联系方式等必要信息；不要发布他人隐私，也不要重复刷屏。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">移动端访问信息论坛方便吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="a"><div class="a-inner">多数论坛已适配移动端，导航折叠、列表精简，适合碎片时间浏览。需要发布长文或上传多图时，桌面端体验会更完整。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="q" type="button" aria-expanded="false">看到可疑信息怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="a"><div class="a-inner">先不要进行任何转账或支付，保留截图与聊天记录，并通过页面反馈入口提交说明。平台通常会对可疑内容进行核查处理。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section class="block" id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <div class="kicker">Community</div>
+        <h2 id="comments-title">网友讨论摘录</h2>
+        <p style="text-align:center">以下内容为社区讨论氛围的整理呈现，便于了解常见提问方向。</p>
+      </div>
+
+      <div class="comments">
+        <div class="comment">
+          <div class="who">城南散步者</div>
+          <p>按照入口指南先看了公告和版规，再找房屋板块，确实比一上来乱翻效率高很多。信息分类清楚是这类论坛最大的优点。</p>
+          <div class="when">讨论 · 居住信息</div>
+        </div>
+        <div class="comment">
+          <div class="who">周末搬家人</div>
+          <p>二手闲置板块里同城面交比较方便，建议大家都把成色和配件写清楚，沟通成本会低不少。</p>
+          <div class="when">讨论 · 二手交易</div>
+        </div>
+        <div class="comment">
+          <div class="who">地铁通勤族</div>
+          <p>招聘版块的信息更新挺快，不过还是要自己核对公司和工作地点。我一般会先看历史发帖再决定要不要联系。</p>
+          <div class="when">讨论 · 招聘求职</div>
+        </div>
+        <div class="comment">
+          <div class="who">街角面包房</div>
+          <p>同城交流板块的话题比较生活化，适合找本地活动和兴趣小组。移动端打开也顺畅，通勤路上就能看。</p>
+          <div class="when">讨论 · 同城交流</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小红楼信息论坛入口</h3>
+        <p>面向本地城市生活的信息交流入口说明页，帮助用户理解板块结构、掌握浏览方法，并更安全地参与同城信息互动。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#boards">板块导航</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#choose">信息甄别</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用板块</h3>
+        <ul>
+          <li><a href="#boards">房屋租售</a></li>
+          <li><a href="#boards">二手闲置</a></li>
+          <li><a href="#boards">招聘求职</a></li>
+          <li><a href="#boards">生活服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">网友讨论</a></li>
+          <li><a href="#" id="footFeedback">意见反馈</a></li>
+          <li><a href="#" id="footReport">内容举报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小红楼信息论坛入口 · 信息交流入口说明</span>
+      <span>本页内容用于介绍信息论坛的使用方式与板块结构</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-box">
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>填写简要信息后即可提交。请确保内容真实，不要在公开内容中填写他人隐私。</p>
+    <label for="subTitle">标题</label>
+    <input id="subTitle" type="text" placeholder="例如：个人直租 · 两居室 · 近地铁">
+    <label for="subCat">投稿板块</label>
+    <select id="subCat">
+      <option>房屋租售</option>
+      <option>二手闲置</option>
+      <option>招聘求职</option>
+      <option>生活服务</option>
+      <option>同城交流</option>
+    </select>
+    <label for="subBody">内容简述</label>
+    <textarea id="subBody" rows="4" placeholder="补充时间、地点、联系方式等必要信息"></textarea>
+    <div class="close-row">
+      <button class="btn btn-primary" type="button" id="submitOk">提交投稿</button>
+      <button class="btn" type="button" style="background:#eef3f7;color:#22303c;margin-left:.5rem" data-close="submitModal">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+  <div class="modal-box">
+    <h3 id="feedbackTitle">意见反馈 / 内容举报</h3>
+    <p>请简要描述你遇到的问题。若涉及具体帖子，请附上标题或链接，便于核查。</p>
+    <label for="fbType">反馈类型</label>
+    <select id="fbType">
+      <option>页面使用问题</option>
+      <option>信息不准确</option>
+      <option>可疑或违规内容</option>
+      <option>其他建议</option>
+    </select>
+    <label for="fbBody">详细说明</label>
+    <textarea id="fbBody" rows="4" placeholder="请描述具体情况"></textarea>
+    <div class="close-row">
+      <button class="btn btn-primary" type="button" id="fbOk">提交反馈</button>
+      <button class="btn" type="button" style="background:#eef3f7;color:#22303c;margin-left:.5rem" data-close="feedbackModal">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">内容整理说明</h3>
+    <p>本页由信息论坛内容编辑组整理，结合常见板块结构与用户浏览习惯，归纳出入口使用、信息甄别与社区互动建议，供初次接触信息论坛的用户参考。</p>
+    <p>编辑方向：本地生活信息分类、论坛浏览效率、安全交易提示。</p>
+    <div class="close-row">
+      <button class="btn" type="button" style="background:#eef3f7;color:#22303c" data-close="authorModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var searchBox = document.getElementById('searchBox');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    searchBox.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      searchBox.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 板块筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#boardGrid .card'));
+  var empty = document.getElementById('filterEmpty');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(c){
+      var match = (cat === 'all' || c.getAttribute('data-cat') === cat);
+      c.classList.toggle('hide', !match);
+      if(match) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('topicSearch');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){ applyFilter('all'); toast('已显示全部板块'); return; }
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = (c.textContent || '').toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      c.classList.toggle('hide', !match);
+      if(match) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    if(shown === 0){ toast('没有找到与“' + searchInput.value.trim() + '”匹配的板块'); }
+    else { toast('找到 ' + shown + ' 个相关板块'); }
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter('all'); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('liked');
+      span.textContent = on ? (base + 1) : base;
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item .q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 40) + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modalMap = {
+    submitBtn: 'submitModal',
+    footFeedback: 'feedbackModal',
+    footReport: 'feedbackModal'
+  };
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('footFeedback').addEventListener('click', function(e){ e.preventDefault(); openModal('feedbackModal'); });
+  document.getElementById('footReport').addEventListener('click', function(e){ e.preventDefault(); openModal('feedbackModal'); });
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = document.getElementById(btn.getAttribute('data-close'));
+      if(m) closeModal(m);
+    });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitOk').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ toast('请先填写投稿标题'); return; }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    closeModal(document.getElementById('submitModal'));
+    toast('投稿已提交，等待整理');
+  });
+
+  document.getElementById('fbOk').addEventListener('click', function(){
+    var b = document.getElementById('fbBody').value.trim();
+    if(!b){ toast('请先填写反馈说明'); return; }
+    document.getElementById('fbBody').value = '';
+    closeModal(document.getElementById('feedbackModal'));
+    toast('反馈已收到，感谢你的帮助');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 内容整理说明弹窗：点击页脚品牌区触发 */
+  var brandTitle = document.querySelector('.foot-grid h3');
+  if(brandTitle){
+    brandTitle.style.cursor = 'pointer';
+    brandTitle.setAttribute('title','点击查看内容整理说明');
+    brandTitle.addEventListener('click', function(){ openModal('authorModal'); });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
